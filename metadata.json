@@ -1,0 +1,6 @@
+{
+  "name": "CHEMDESIGN X",
+  "description": "AI Process Intelligence Studio for autonomous P&ID generation, chemical engineering calculations, data analysis, and MATLAB code synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
